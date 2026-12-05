@@ -55,7 +55,7 @@
 
     millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
 
-    steam-presence.url = "github:JustTemmie/steam-presence";
+    steam-presence.url = "github:JustTemmie/steam-presence/steam-presence-v2";
 
     nixcord.url = "github:FlameFlag/nixcord";
 

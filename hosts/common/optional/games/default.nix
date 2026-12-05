@@ -6,6 +6,7 @@
   ];
 
   environment.systemPackages = with pkgs; [
+    lumafly
     lutris
     osu-lazer-bin
     prismlauncher
