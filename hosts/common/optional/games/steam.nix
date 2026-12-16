@@ -1,14 +1,11 @@
 { pkgs, ... }: {
-  imports = [
-    ./millennium.nix
-  ];
-
   environment.systemPackages = with pkgs; [
     mangohud
   ];
 
   programs.steam = {
     enable = true;
+    package = pkgs.steamWithMillennium;
     extest.enable = true;
     extraPackages = with pkgs; [
       # Needed to update the steam controller's firmware

@@ -2,7 +2,7 @@
 {
   imports = [
     ./gamemode.nix
-    ./steam
+    ./steam.nix
   ];
 
   environment.systemPackages = with pkgs; [

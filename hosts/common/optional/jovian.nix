@@ -1,6 +1,7 @@
 {
   inputs,
   config,
+  pkgs,
   lib,
   ...
 }:
@@ -12,8 +13,13 @@ in
 {
   imports = [
     inputs.jovian.nixosModules.jovian
-    ./millennium.nix
   ];
+
+  programs.steam.package = lib.mkForce (
+    pkgs.steamWithMillennium.override {
+      steam = pkgs.jovianPackages.steam;
+    }
+  );
 
   jovian = {
     steam = {

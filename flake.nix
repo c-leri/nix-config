@@ -53,11 +53,9 @@
 
     jovian.url = "github:Jovian-Experiments/Jovian-NixOS";
 
-    millennium.url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
-
     steam-presence.url = "github:JustTemmie/steam-presence/steam-presence-v2";
 
-    nixcord.url = "github:FlameFlag/nixcord";
+    nixcord.url = "github:4evy/nixcord";
 
     reaper-flake.url = "github:9Prestidigitator/reaper-flake";
 
